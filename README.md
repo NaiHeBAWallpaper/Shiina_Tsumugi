@@ -1,3 +1,5 @@
+![Shiina Tsumugi wallpaper preview](assets/loading.jpg)
+
 # Shiina Tsumugi
 
 A Blue Archive web wallpaper for Wallpaper Engine.
